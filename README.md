@@ -2,6 +2,8 @@
 
 Site web éditorial dédié à une sélection de films psychologiques, conçu avec une ambiance visuelle dynamique réagissant à l'interaction de l'utilisateur.
 
+**Voir le site web en ligne :** [https://janna0508.github.io/high_frequency_movies/](https://janna0508.github.io/high_frequency_movies/)
+
 ## Fonctionnalités
 - **Accueil interactif :** liste des films accompagnée d'une onde animée centrale.
 - **Thèmes dynamiques :** au survol de la souris ou à la navigation au clavier (`Tab`), le thème visuel (`theme-climax`, `theme-american`, `theme-seven`, `theme-harakiri`) adapte les couleurs, l'animation de l'onde et l'effet lumineux sur l'onde centrale.
